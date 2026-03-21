@@ -107,7 +107,6 @@ Java · XML · PHP · SQL · Android Studio · Postman · GitHub
 ### 🏆 Achievements
 
 - 🥇 Diploma with **91.54%**
-- 📈 Rank **2117 (SEBC)**
 - 🧠 Oracle Certified Foundations Associate
 
 ---
