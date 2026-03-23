@@ -97,9 +97,9 @@ Java · XML · PHP · SQL · Android Studio · Postman · GitHub
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChaitanyaPatil45&theme=github_dark&hide_border=false" /><br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ChaitanyaPatil45&theme=github_dark&hide_border=false" /><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaPatil45&theme=github_dark&layout=compact" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ChaitanyaDevX&theme=github_dark&hide_border=false" /><br/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=ChaitanyaDevX&theme=github_dark&hide_border=false" /><br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaDevX&theme=github_dark&layout=compact" />
 </p>
 
 ---
